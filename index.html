@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Harvest & Hearth — Modern Bistro</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html,body { height: 100%; }
+    body { font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background-color:#f8fafc; }
+  </style>
+</head>
+<body>
+  <section class="max-w-5xl mx-auto my-16 bg-white rounded-2xl shadow-xl overflow-hidden grid grid-cols-1 md:grid-cols-2">
+    <div class="p-8 md:p-12 flex flex-col justify-between">
+      <div>
+        <div class="flex items-center gap-3">
+          <div class="h-12 w-12 flex items-center justify-center bg-amber-500 text-white rounded-lg font-bold">H&H</div>
+          <div>
+            <p class="text-sm text-gray-500">Harvest & Hearth</p>
+            <p class="text-xs text-amber-500 font-semibold">Modern Farm-to-Table Bistro</p>
+          </div>
+        </div>
+
+        <h1 class="mt-6 text-3xl sm:text-4xl font-extrabold leading-tight text-gray-900">
+          Seasonal flavors, thoughtfully crafted.
+        </h1>
+
+        <p class="mt-4 text-gray-600 max-w-xl">
+          Experience a curated menu of locally sourced ingredients transformed into bold, comforting dishes. Cozy atmosphere, attentive service, and a menu that changes with the seasons.
+        </p>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#reserve" class="inline-flex items-center gap-3 px-5 py-3 bg-amber-500 hover:bg-amber-600 text-white rounded-lg font-semibold shadow">
+            Reserve a Table
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+          </a>
+          <a href="#menu" class="inline-flex items-center gap-2 px-5 py-3 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-50">
+            View Menu
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-8 grid grid-cols-2 gap-4 items-end">
+        <div class="flex items-start gap-3">
+          <div class="p-3 bg-gray-50 rounded-lg">
+            <svg class="w-6 h-6 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3-1.567 3-3.5S13.657 1 12 1 9 2.567 9 4.5 10.343 8 12 8zM5 20h14M7 20a2 2 0 01-2-2v-5a2 2 0 012-2h1M17 20a2 2 0 002-2v-5a2 2 0 00-2-2h-1M8 12h8" /></svg>
+          </div>
+          <div>
+            <p class="text-sm text-gray-500">Open Daily</p>
+            <p class="text-sm font-semibold text-gray-800">11:30 AM — 10:00 PM</p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-3">
+          <div class="p-3 bg-gray-50 rounded-lg">
+            <svg class="w-6 h-6 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </div>
+          <div>
+            <p class="text-sm text-gray-500">Location</p>
+            <p class="text-sm font-semibold text-gray-800">128 Orchard Lane, Willow City</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative">
+      <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=6b7d2b7e1f6c9b9b7a2d7f4a8c6e2e9f" alt="Chef plating a seasonal dish" class="w-full h-full object-cover min-h-[320px] md:min-h-full">
+
+      <div class="absolute left-5 bottom-5 bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-4 max-w-xs">
+        <div class="flex items-center justify-between">
+          <div>
+            <p class="text-xs text-gray-500">Featured Dish</p>
+            <p class="font-semibold text-gray-900">Braised Short Rib • Root Vegetables</p>
+          </div>
+          <div class="text-amber-600 font-extrabold text-lg">$28</div>
+        </div>
+        <p class="mt-2 text-sm text-gray-600">Slow-braised short rib served with heirloom carrots, parsnip purée, and a red wine jus.</p>
+        <div class="mt-3 flex gap-2">
+          <a href="#order" class="text-sm px-3 py-2 bg-amber-500 text-white rounded-md">Order Now</a>
+          <a href="#details" class="text-sm px-3 py-2 border border-gray-200 rounded-md text-gray-700">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-5xl mx-auto my-16 bg-white rounded-2xl shadow-xl overflow-hidden grid grid-cols-1 md:grid-cols-2">
+    <div class="p-8 md:p-12 flex flex-col justify-between">
+      <div>
+        <div class="flex items-center gap-3">
+          <div class="h-12 w-12 flex items-center justify-center bg-amber-500 text-white rounded-lg font-bold">H&H</div>
+          <div>
+            <p class="text-sm text-gray-500">Harvest & Hearth</p>
+            <p class="text-xs text-amber-500 font-semibold">Private Dining & Events</p>
+          </div>
+        </div>
+
+        <h1 class="mt-6 text-3xl sm:text-4xl font-extrabold leading-tight text-gray-900">
+          Host your next gathering with us.
+        </h1>
+
+        <p class="mt-4 text-gray-600 max-w-xl">
+          Intimate private dining and bespoke events featuring seasonal menus, attentive staff, and a warm, inviting atmosphere tailored to your needs.
+        </p>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#events" class="inline-flex items-center gap-3 px-5 py-3 bg-amber-500 hover:bg-amber-600 text-white rounded-lg font-semibold shadow">
+            Inquire About Events
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+          </a>
+          <a href="#catering" class="inline-flex items-center gap-2 px-5 py-3 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-50">
+            Catering Services
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-8 grid grid-cols-2 gap-4 items-end">
+        <div class="flex items-start gap-3">
+          <div class="p-3 bg-gray-50 rounded-lg">
+            <svg class="w-6 h-6 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3-1.567 3-3.5S13.657 1 12 1 9 2.567 9 4.5 10.343 8 12 8zM5 20h14M7 20a2 2 0 01-2-2v-5a2 2 0 012-2h1M17 20a2 2 0 002-2v-5a2 2 0 00-2-2h-1M8 12h8" /></svg>
+          </div>
+          <div>
+            <p class="text-sm text-gray-500">Capacity</p>
+            <p class="text-sm font-semibold text-gray-800">Up to 40 Guests</p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-3">
+          <div class="p-3 bg-gray-50 rounded-lg">
+            <svg class="w-6 h=6 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </div>
+          <div>
+            <p class="text-sm text-gray-500">Booking</p>
+            <p class="text-sm font-semibold text-gray-800">Private events & seasonal menus available</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative">
+      <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=8a3f9e2d9c3b4b6d7f6a5b4c3d2e1f0a" alt="Private dining setup with seasonal decor" class="w-full h-full object-cover min-h-[320px] md:min-h-full">
+
+      <div class="absolute left-5 bottom-5 bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-4 max-w-xs">
+        <div class="flex items-center justify-between">
+          <div>
+            <p class="text-xs text-gray-500">Event Highlight</p>
+            <p class="font-semibold text-gray-900">Chef's Tasting • Seasonal Menu</p>
+          </div>
+          <div class="text-amber-600 font-extrabold text-lg">Custom</div>
+        </div>
+        <p class="mt-2 text-sm text-gray-600">Customized multi-course tasting menus, wine pairings, and attentive service for private gatherings and celebrations.</p>
+        <div class="mt-3 flex gap-2">
+          <a href="#inquire" class="text-sm px-3 py-2 bg-amber-500 text-white rounded-md">Get a Quote</a>
+          <a href="#events-details" class="text-sm px-3 py-2 border border-gray-200 rounded-md text-gray-700">Event Details</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
